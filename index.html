@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 🎂</title>
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/qvjz8QFW/Logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Cụm điều khiển âm thanh hiển thị từ đầu -->
+  <div class="audio-control-wrapper">
+    <button id="mute-btn" class="mute-btn">
+      <span id="mute-icon">🔊</span>
+    </button>
+    <div class="volume-slider-container">
+      <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="1" />
+    </div>
+  </div>
+
+  <div id="password-screen" class="password-screen">
+    <div class="password-content">
+      <img src="https://i.pinimg.com/originals/8c/d0/61/8cd061f25177d38be9719798c5127a9f.gif" alt="Cute GIF"
+        class="pass-gif" />
+      <div class="pass-right-side">
+        <p class="pass-label">Nhập Password</p>
+        <div class="pass-input-wrapper">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+        <div class="keypad">
+          <button class="key" data-value="1">1</button>
+          <button class="key" data-value="2">2</button>
+          <button class="key" data-value="3">3</button>
+          <button class="key" data-value="4">4</button>
+          <button class="key" data-value="5">5</button>
+          <button class="key" data-value="6">6</button>
+          <button class="key" data-value="7">7</button>
+          <button class="key" data-value="8">8</button>
+          <button class="key" data-value="9">9</button>
+          <button class="key empty"></button>
+          <button class="key" data-value="0">0</button>
+          <button class="key delete" id="key-del">⌫</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="main-experience" style="display: none">
+    <div class="floating-elements" id="floating-elements"></div>
+
+    <div class="container">
+      <div class="cake-container">
+        <img src="asset/candle.png" alt="Candle" class="candle-img" id="candle-img" />
+        <img src="asset/cake.png" alt="Cake" class="cake-img" id="cake-clickable" style="cursor: pointer" />
+      </div>
+      <p class="instruction" id="instruction-text">
+        Nhấn vào bánh để thắp nến
+      </p>
+    </div>
+
+    <div class="letter-container" id="letter-container">
+      <img src="asset/letter.png" alt="Letter" class="letter-img" />
+      <div class="letter-text">Open</div>
+    </div>
+
+    <div class="message-modal" id="message-modal">
+      <div class="fireworks-container" id="fireworks-container"></div>
+      <div class="letter-paper">
+        <span class="close-btn" id="close-modal">&times;</span>
+        <h2>Gửi Hiensupercute! 🎂</h2>
+        <p>
+          Sinh nhật vui vẻ nhe chị! 🎉 <br /><br />
+          Tuổi mới luôn xinh đẹp, rạng rỡ, hạnh phúc và gặt hái được thật nhiều
+          thành công hơn nữa. Cảm ơn chị đã hướng dẫn em để làm quen với công việc 
+          khi em mới vào công ty. Nhờ vậy mà em mới có được nhiều kỷ niệm đáng nhớ với mọi người 
+          <br /><br />
+          Mong chị sẽ luôn vui vẻ, cười tươi xinh như bông hoa, may mắn và những điều ước sẽ thành hiện thực.
+          Chúc chị có ngày sinh nhật trọn vẹn, nhiều ý nghĩa bên gia đình và bạn bè.
+          <br /><br />
+          À quên, bớt xấu tính lại nhe! 🤫
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <audio id="bg-music" src="asset/sound/nhac.mp3" loop></audio>
+  <audio id="pop-sound" src="asset/sound/pop.mp3"></audio>
+  <audio id="candle-sound" src="asset/sound/candle.mp3"></audio>
+  <audio id="firework-sound" src="asset/sound/Firework.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
